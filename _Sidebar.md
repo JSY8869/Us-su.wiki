@@ -1,5 +1,6 @@
-# Tip or Information
+# raspberry coding tip
 - [라즈베리파이 코딩하기](https://github.com/JSY8869/Us-su/wiki/%EB%9D%BC%EC%A6%88%EB%B2%A0%EB%A6%AC%ED%8C%8C%EC%9D%B4-%EC%BD%94%EB%94%A9%ED%95%98%EA%B8%B0)
+# Tip or Information
 - [Markdown 사용법](https://github.com/JSY8869/Us-su/wiki/Markdown-%EC%82%AC%EC%9A%A9%EB%B2%95)
 - [Markdown 작성을 위한 팁](https://github.com/JSY8869/Us-su/wiki/Markdown-%EC%9E%91%EC%84%B1%EC%9D%84-%EC%9C%84%ED%95%9C-%ED%8C%81)
 - [Wiki side bar 수정방법](https://github.com/JSY8869/Us-su/wiki/Wiki-side-bar-%EC%88%98%EC%A0%95%EB%B0%A9%EB%B2%95)
