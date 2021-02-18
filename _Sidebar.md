@@ -2,7 +2,7 @@
 - [라즈베리파이 c언어 코딩](https://github.com/JSY8869/Us-su/wiki/%EB%9D%BC%EC%A6%88%EB%B2%A0%EB%A6%AC%ED%8C%8C%EC%9D%B4-c%EC%96%B8%EC%96%B4-%EC%BD%94%EB%94%A9)
 - [라즈베리파이 파이썬 코딩](https://github.com/JSY8869/Us-su/wiki/%EB%9D%BC%EC%A6%88%EB%B2%A0%EB%A6%AC%ED%8C%8C%EC%9D%B4-%EC%BD%94%EB%94%A9%ED%95%98%EA%B8%B0)
 # Tip or Information
-- [어플리케이션 제작 과정](https://github.com/JSY8869/Us-su/wiki/어플리케이션-제작-과정-완벽-정리)
+- [어플리케이션 제작 과정](https://github.com/JSY8869/Us-su/wiki/%EC%96%B4%ED%94%8C%EB%A6%AC%EC%BC%80%EC%9D%B4%EC%85%98-%EC%A0%9C%EC%9E%91-%EA%B3%BC%EC%A0%95)
 - [인공지능 학습용 데이터 무료 다운로드 페이지](https://github.com/JSY8869/Us-su/wiki/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5-%ED%95%99%EC%8A%B5%EC%9A%A9-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%AC%B4%EB%A3%8C-%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-%ED%8E%98%EC%9D%B4%EC%A7%80)
 - [Markdown 사용법](https://github.com/JSY8869/Us-su/wiki/Markdown-%EC%82%AC%EC%9A%A9%EB%B2%95)
 - [Markdown 작성을 위한 팁](https://github.com/JSY8869/Us-su/wiki/Markdown-%EC%9E%91%EC%84%B1%EC%9D%84-%EC%9C%84%ED%95%9C-%ED%8C%81)
