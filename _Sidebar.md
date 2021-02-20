@@ -14,3 +14,4 @@
 - [한이음 수상작 동향 조사](https://github.com/JSY8869/Us-su/wiki/%ED%95%9C%EC%9D%B4%EC%9D%8C-%EC%88%98%EC%83%81%EC%9E%91-%EB%8F%99%ED%96%A5-%EC%A1%B0%EC%82%AC)
 # languages
 - [React Native의 특징, 장점, 단점](https://github.com/JSY8869/Us-su/wiki/React-Native%EC%9D%98-%ED%8A%B9%EC%A7%95,-%EC%9E%A5%EC%A0%90,-%EB%8B%A8%EC%A0%90)
+- [KOTLIN의 특징, 장점, 단점](https://github.com/JSY8869/Us-su/wiki/KOTLIN%EC%9D%98-%ED%8A%B9%EC%A7%95,-%EC%9E%A5%EC%A0%90,-%EB%8B%A8%EC%A0%90)
