@@ -15,3 +15,4 @@
 # languages
 - [React Native의 특징, 장점, 단점](https://github.com/JSY8869/Us-su/wiki/React-Native%EC%9D%98-%ED%8A%B9%EC%A7%95,-%EC%9E%A5%EC%A0%90,-%EB%8B%A8%EC%A0%90)
 - [KOTLIN의 특징, 장점, 단점](https://github.com/JSY8869/Us-su/wiki/KOTLIN%EC%9D%98-%ED%8A%B9%EC%A7%95,-%EC%9E%A5%EC%A0%90,-%EB%8B%A8%EC%A0%90)
+- [Java의 특징, 장점, 단점( Kotlin)](https://github.com/JSY8869/Us-su/wiki/Java%EC%9D%98-%ED%8A%B9%EC%A7%95,-%EC%9E%A5%EC%A0%90,-%EB%8B%A8%EC%A0%90(-Kotlin))
